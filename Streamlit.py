@@ -43,7 +43,7 @@ st.write(f'你输入的姓名为{name}')
 password = st.text_input('请输入密码：',type='password')
 st.write(f'你输入的姓名为{password}')
 # 单选按钮
-gender=st.radio(label:"请输入您的性别"，options:st.write(f"您的性别为:{gender}")
+gender=st.radio("请输入您的性别"，st.write(f"您的性别为:{gender}")
 "男"，"女"，"未知"]，index=2)
 # 运行程序
 # 需要在终端输入'streamlit run xxx.py'
