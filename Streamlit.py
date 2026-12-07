@@ -1,6 +1,17 @@
 import streamlit as st
+st.set_page_config(
+    page_title="Streamlit 测试",
+    page_icon="🧊",
+    layout="wide",
+    initial_sidebar_state="expanded",
+    menu_items={
+        'Get Help': 'https://www.extremelycoolapp.com/help',
+        'Report a bug': "https://www.extremelycoolapp.com/bug",
+        'About': "# This is a header. This is an *extremely* cool app!"
+    }
+)
 # 大标题
-st.title('Streamlit 入门')
+st.title('Streamlit 测试')
 st.header('Streamlit 一级标题')
 st.subheader('Streamlit二级标题')
 # 段落文字
@@ -14,14 +25,14 @@ st.write('性格是布偶猫最大的魅力。它们极度温顺、安静且粘�
 st.write('养护方面，需要定期梳理其丰厚毛发以防止打结，并提供足够的关注与互动。\
 拥有一只布偶猫，就如同拥有了一位温柔优雅、终生依恋的毛茸茸家人。')
 
-# 图片
-st.image('streamlit素材/2026-06-25_20.54.34.png',width=500,)
-# 音频
-st.write('冬眠2023')
-st.audio('streamlit素材/冬眠2023.mp3')
-# 视频
-st.write('使用python构建九九乘法表')
-st.video('streamlit素材/一口气带你看懂九九乘法表的实现原理.mp4')
+# # 图片
+# st.image('streamlit素材/2026-06-25_20.54.34.png',width=500,)
+# # 音频
+# st.write('冬眠2023')
+# st.audio('streamlit素材/冬眠2023.mp3')
+# # 视频
+# st.write('使用python构建九九乘法表')
+# st.video('streamlit素材/一口气带你看懂九九乘法表的实现原理.mp4')
 # 表格
 employees = {
     '姓名':['王秀英','张宇轩','刘志强'],
