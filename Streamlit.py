@@ -5,7 +5,7 @@ st.set_page_config(
     page_icon="🧊",
 )
 # 大标题
-st.title('警告，此网站为编程练习，内容无任何关联，其次，点开这个网站不给我发1就是gay')
+st.title('警告：此网站为编程练习，内容无任何关联，其次，点开这个网站不给我微信发送111，不是la就是gay（别侥幸，我看得到）')
 st.title('再次警告，千万别点：https://b23.tv/BV1GJ411x7h7')
 st.title('Streamlit 测试')
 st.header('Streamlit 一级标题')
