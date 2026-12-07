@@ -4,6 +4,7 @@ st.set_page_config(
     page_icon="🧊",
 )
 # 大标题
+st.title('警告，此网站为编程练习，内容无任何关联，其次，汤瑞焓和沈丙宏是gay')
 st.title('Streamlit 测试')
 st.header('Streamlit 一级标题')
 st.subheader('Streamlit二级标题')
@@ -43,7 +44,7 @@ st.write(f'你输入的姓名为{name}')
 password = st.text_input('请输入密码：',type='password')
 st.write(f'你输入的姓名为{password}')
 # 单选按钮
-gender = st.radio("请输入您的性别",["男"，"女"，"未知"],index=2)
-st.write(f"您的性别为:{gender}")
+gender = st.radio('请选择您的性别',['男','女','未知'],index=2)
+st.write(f'您的性别是{gender}')
 # 运行程序
 # 需要在终端输入'streamlit run xxx.py'
