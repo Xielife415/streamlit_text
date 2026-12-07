@@ -2,7 +2,7 @@ import streamlit as st
 st.set_page_config(
     page_title="Streamlit 测试",
     page_icon="🧊",
-    layout="wide",
+    layout="None",
     initial_sidebar_state="expanded",
     menu_items={
         'Get Help': 'https://www.extremelycoolapp.com/help',
