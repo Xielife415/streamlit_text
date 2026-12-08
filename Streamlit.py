@@ -3,6 +3,15 @@ import requests
 st.set_page_config(
     page_title="Streamlit 测试",
     page_icon="🧊",
+    layout="centered",
+    # 控制的是侧边的状态栏
+    initial_sidebar_state="expanded",
+    # 本质是超链接
+    menu_items={
+        'Get Help': None,
+        'Report a bug': None,
+        'About': None
+    }
 )
 # 大标题
 st.write('警告：此网站为编程练习，内容无任何关联，其次，点开这个网站不给我微信发送111，不是la就是gay（别侥幸，我看得到）')
