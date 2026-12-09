@@ -40,7 +40,7 @@ if music_name:
     music_url = re.findall(r, response.text)
     st.write(f'下列是搜索‘{music_name}’的结果')
     count = 0
-    for i in music_url[:5]:
+    for i in music_url[:10]:
         count += 1
         st.write(f'搜索结果{count}:')
         st.audio(i)
