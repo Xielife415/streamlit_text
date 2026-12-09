@@ -17,6 +17,23 @@ st.set_page_config(
         'About': None
     }
 )
+st.markdown(
+    """
+    <style>
+    /* 1. 隐藏右上角的菜单按钮（三个点） */
+    #MainMenu {visibility: hidden;}
+
+    /* 2. 隐藏右上角的 Deploy 按钮（尝试两个常见类名） */
+    .stDeployButton {display: none;}
+    .stAppDeployButton {display: none;}
+
+    /* 3. 隐藏右下角的 Streamlit 标志/组件（具体类名可能随版本变化） */
+    [data-testid="stDecoration"] {display: none;}
+
+    </style>
+    """,
+    unsafe_allow_html=True,
+)
 # 标题
 st.caption('网站由 Xie-if 开发',text_alignment='center')
 st.title('基于Streamlit开发的音乐平台',text_alignment="center")
