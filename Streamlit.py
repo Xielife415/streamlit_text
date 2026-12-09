@@ -8,14 +8,14 @@ st.set_page_config(
     page_icon="🧊",
     # 布局(wide占满全屏，centered居中布局，None默认占位 居中)
     layout="centered",
-    # 控制的是侧边的状态栏
-    initial_sidebar_state="expanded",
-    # 本质是超链接
-    menu_items={
-        'Get Help': None,
-        'Report a bug': None,
-        'About': None
-    }
+    # # 控制的是侧边的状态栏
+    # initial_sidebar_state="expanded",
+    # # 本质是超链接
+    # menu_items={
+    #     'Get Help': None,
+    #     'Report a bug': None,
+    #     'About': None
+    # }
 )
 # 标题
 st.title('基于Streamlit开发的音乐平台',text_alignment="center")
