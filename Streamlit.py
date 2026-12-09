@@ -18,6 +18,7 @@ st.set_page_config(
     }
 )
 # 标题
+st.caption('网站由 Xie-if 开发',text_alignment='center')
 st.title('基于Streamlit开发的音乐平台',text_alignment="center")
 st.subheader('说明：音频来源于',text_alignment='center')
 st.subheader('“在抖音的搜索列表结果视频”',text_alignment='center')
