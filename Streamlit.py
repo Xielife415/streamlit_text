@@ -5,7 +5,7 @@ from urllib.parse import quote
 # 页面设置
 st.set_page_config(
     page_title="Music",
-    page_icon="🧊",
+    page_icon="🎵",
     # 布局(wide占满全屏，centered居中布局，None默认占位 居中)
     layout="centered",
     # 控制的是侧边的状态栏
@@ -17,6 +17,25 @@ st.set_page_config(
         'About': None
     }
 )
+st.html("""
+<style>
+/* ① 右上角三个点主菜单 */
+#MainMenu,
+[data-testid="stMainMenu"] { display: none !important; }
+
+/* ② 右上角 Fork：只藏“带文字”的按钮，纯图标那个（GitHub）保留 */
+[data-testid="stToolbarActions"]
+  [data-testid="stToolbarActionButton"]:has([data-testid="stToolbarActionButtonLabel"]) {
+  display: none !important;
+}
+
+/* ③ 右下角 “Made with Streamlit / 社区” 徽标 */
+#viewerBadge,
+[class*="viewerBadge"],
+[data-testid="stViewerBadge"],
+a[href*="streamlit.io"] { display: none !important; }
+</style>
+""")
 # 标题
 st.caption('网站由 Xie-if 开发',text_alignment='center')
 st.title('基于Streamlit开发的音乐平台',text_alignment="center")
