@@ -1,4 +1,2 @@
 requests
 streamlit
-re
-streamlit == 1.59.0
