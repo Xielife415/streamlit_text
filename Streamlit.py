@@ -11,6 +11,25 @@ def welcome_page():
             'About': None
         }
     )
+    st.html("""
+    <style>
+    /* ① 右上角三个点主菜单 */
+    #MainMenu,
+    [data-testid="stMainMenu"] { display: none !important; }
+
+    /* ② 右上角 Fork：只藏“带文字”的按钮，纯图标那个（GitHub）保留 */
+    [data-testid="stToolbarActions"]
+      [data-testid="stToolbarActionButton"]:has([data-testid="stToolbarActionButtonLabel"]) {
+      display: none !important;
+    }
+
+    /* ③ 右下角 “Made with Streamlit / 社区” 徽标 */
+    #viewerBadge,
+    [class*="viewerBadge"],
+    [data-testid="stViewerBadge"],
+    a[href*="streamlit.io"] { display: none !important; }
+    </style>
+    """)
     st.title('欢迎来到由Xie-if开发的网站',text_alignment='center')
     st.subheader('在这里你几乎可以下载抖音大部分视频（包括其背景音乐）、图集、动图',text_alignment='center',divider='blue')
     st.subheader('跟随左边的导航开始吧',text_alignment='center',divider='blue')
