@@ -40,7 +40,7 @@ st.subheader('说明：音频来源于',text_alignment='center')
 st.subheader('“在抖音的搜索列表结果视频”',text_alignment='center')
 st.subheader('对应的背景音乐，请注意甄别',text_alignment='center')
 st.subheader('音频不一定是对应音乐的完整版，音频可下载',text_alignment='center',divider='blue')
-st.caption('注:音频来源于爬虫链接',text_alignment='center',divider='blue')
+st.caption('注:音频来源于爬虫链接',text_alignment='center')
 @st.cache_data()
 def get_music(music_name):
     url_name = quote(music_name)
