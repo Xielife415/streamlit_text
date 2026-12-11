@@ -32,7 +32,7 @@ def welcome_page():
     """)
     st.title('欢迎来到由Xie-if开发的网站',text_alignment='center')
     st.subheader('在这里你几乎可以下载抖音大部分视频（包括其背景音乐）、图集、动图',text_alignment='center',divider='blue')
-    st.subheader('跟随左边的导航开始吧',text_alignment='center',divider='blue')
+    st.subheader('跟随左上角的>>导航开始吧',text_alignment='center',divider='blue')
     st.caption('更多想法正在开发中······',text_alignment='center')
 pg = st.navigation([
     st.Page(welcome_page, title="Welcome", icon="🐋"),
