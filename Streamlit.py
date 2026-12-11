@@ -34,7 +34,7 @@ def welcome_page():
     st.subheader('在这里你几乎可以下载抖音大部分视频（包括其背景音乐）、图集、动图',text_alignment='center',divider='blue')
     st.subheader('跟随左上角的>>导航开始吧',text_alignment='center',divider='blue')
     st.caption('更多想法正在开发中······',text_alignment='center')
-    st.subheadee=r('注：此网站仅作为前端开发使用',text_alignment='center')
+    st.subheader=('注：此网站仅作为前端开发使用',text_alignment='center')
 pg = st.navigation([
     st.Page(welcome_page, title="Welcome", icon="🐋"),
     st.Page(
