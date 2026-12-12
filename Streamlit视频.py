@@ -14,25 +14,25 @@ st.set_page_config(
         'About': None
     }
 )
-st.html("""
-<style>
-/* ① 右上角三个点主菜单 */
-#MainMenu,
-[data-testid="stMainMenu"] { display: none !important; }
+# st.html("""
+# <style>
+# /* ① 右上角三个点主菜单 */
+# #MainMenu,
+# [data-testid="stMainMenu"] { display: none !important; }
 
-/* ② 右上角 Fork：只藏“带文字”的按钮，纯图标那个（GitHub）保留 */
-[data-testid="stToolbarActions"]
-  [data-testid="stToolbarActionButton"]:has([data-testid="stToolbarActionButtonLabel"]) {
-  display: none !important;
-}
+# /* ② 右上角 Fork：只藏“带文字”的按钮，纯图标那个（GitHub）保留 */
+# [data-testid="stToolbarActions"]
+#   [data-testid="stToolbarActionButton"]:has([data-testid="stToolbarActionButtonLabel"]) {
+#   display: none !important;
+# }
 
-/* ③ 右下角 “Made with Streamlit / 社区” 徽标 */
-#viewerBadge,
-[class*="viewerBadge"],
-[data-testid="stViewerBadge"],
-a[href*="streamlit.io"] { display: none !important; }
-</style>
-""")
+# /* ③ 右下角 “Made with Streamlit / 社区” 徽标 */
+# #viewerBadge,
+# [class*="viewerBadge"],
+# [data-testid="stViewerBadge"],
+# a[href*="streamlit.io"] { display: none !important; }
+# </style>
+# """)
 # 标题
 st.caption('网站由 Xie-if 开发',text_alignment='center')
 st.title('大肥鱼爬虫工具',text_alignment="center")
