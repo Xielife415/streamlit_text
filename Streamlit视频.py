@@ -66,5 +66,5 @@ if video_name:
             st.write(url)
             st.code(url,wrap_lines=True)
     except Exception as e:
-        st.write('已全部下载')
+        st.write('运行错误')
         break
