@@ -35,8 +35,8 @@ a[href*="streamlit.io"] { display: none !important; }
 """)
 # 标题
 st.caption('网站由 Xie-if 开发',text_alignment='center')
-st.title('🐋大肥鱼爬虫工具',text_alignment="center")
-st.subheader('推荐使用电脑打开',text_alignment="center",divider='blue')
+st.title('大肥鱼爬虫工具',text_alignment="center")
+st.subheader('推荐使用电脑打开',text_alignment="center")
 st.header('注:因平台限制，视频不能在此网页播放，请自行复制到浏览器打开播放并下载',text_alignment='center')
 st.subheader('注:因平台限制，视频不能在此网页播放，请自行复制到浏览器打开播放并下载',text_alignment='center')
 st.caption('注:因平台限制，视频不能在此网页播放，请自行复制到浏览器打开播放并下载',text_alignment='center')
@@ -49,7 +49,7 @@ if video_name:
     headers = {
         'referer': http,
         'user-agent': st.secrets['USER_AGENT'],
-        "cookie": st.secrets['DOUYIN_COOKIE']
+        "cookie": st.secrets['DOUYIN_COOKIE'],
     }
     response = requests.get(http, headers=headers)
     r = r'data.*?aweme_info.*?video.*?play_addr.*?"url_list":\[.*?"(https://v11.*?)",.*?\]'
@@ -60,3 +60,4 @@ if video_name:
         count += 1
         st.write(f'搜索结果{count}:')
         st.write(url)
+        st.code(url,wrap_lines=True)
