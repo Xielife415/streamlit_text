@@ -54,8 +54,8 @@ if video_name:
         'user-agent': st.secrets['USER_AGENT'],
         "cookie": st.secrets['DOUYIN_COOKIE'],
     }
+    st.write('正在请求')
     response = requests.get(http, headers=headers,timeout=10)
-    st.write(response.text)
     st.write(response.status_code)
     r = r'data.*?aweme_info.*?video.*?play_addr.*?"url_list":\[.*?"(https://v11.*?)",.*?\].*?bit_rate'
     video_url_list = re.findall(r, response.text)
