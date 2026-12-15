@@ -47,5 +47,10 @@ pg = st.navigation([
     #     title='大肥鱼爬虫工具(不可用,streamlit那边出了问题)',
     #     icon='🐞'
     # )
+    st.Page(
+        "使用DrissionPage爬取主页内容",
+        title='使用DrissionPage爬取主页内容',
+        icon='🐞'
+    )
 ])
 pg.run()
