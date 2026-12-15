@@ -1,5 +1,23 @@
 import streamlit as st
-st.code('''
+st.set_page_config(
+    page_title="基于DrissionPage自动化爬取抖音主页内容",
+    page_icon="🐞",
+    layout="wide",
+    initial_sidebar_state="expanded",
+    menu_items={
+        'Get Help': None,
+        'Report a bug': None,
+        'About': None
+    }
+)
+st.header('基于DrissionPage自动化爬取抖音主页内容')
+st.subheader('为了简便保存，视频和动图统一保存为MP4格式，图片保存为JPG格式，最终数据存储到‘用户名-data’文件夹')
+st.caption('仅供参考使用，无不良引导')
+st.write('用前必看：运行代码之前，需要在PyCharm安装DrissionPage库，同时要有Chrome浏览器')
+st.write('在终端输入：')
+st.code('pip install DrissionPage')
+st.write('代码主体：')
+st.code(r'''
 from DrissionPage import ChromiumPage
 import requests
 import os
@@ -63,4 +81,4 @@ while True:
     except Exception as e:
         print('已全部下载')
         break
-''',wrap_lines=True)
+''')
