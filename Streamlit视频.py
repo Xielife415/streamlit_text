@@ -33,12 +33,13 @@ a[href*="streamlit.io"] { display: none !important; }
 </style>
 """)
 st.caption('网站由 Xie-if 开发',text_alignment='center')
+st.title('暂时无法使用')
 st.title('大肥鱼爬虫工具',text_alignment="center")
 st.subheader('推荐使用电脑打开',text_alignment="center")
 st.header('注:因平台限制，视频不能在此网页播放，请自行复制到浏览器打开播放并下载',text_alignment='center')
 st.subheader('注:因平台限制，视频不能在此网页播放，请自行复制到浏览器打开播放并下载',text_alignment='center')
 st.caption('注:因平台限制，视频不能在此网页播放，请自行复制到浏览器打开播放并下载',text_alignment='center')
-col1,col2 = st.columns(2,vertical_alignment='bottom',width='stretch')
+col1,col2 = st.columns([0.9,0.1],vertical_alignment='bottom',width='stretch')
 with col1:
     video_name = st.text_input('',placeholder='请输入你要搜索的视频类型',disabled=True)
 with col2:
