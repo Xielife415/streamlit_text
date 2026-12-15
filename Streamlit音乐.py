@@ -55,8 +55,12 @@ def get_music(music_name):
     music_url_list = re.findall(r, response.text)
     return music_url_list
 # 搜索栏
-music_name = st.text_input('请输入你要搜索的音乐名字')
-if music_name:
+col1,col2 = st.columns([0.9,0.1],vertical_alignment='bottom',width='stretch')
+with col1:
+    music_name = st.text_input('',placeholder='请输入你要搜索的音乐')
+with col2:
+    btn1 = st.button('搜索',width=70)
+if music_name and btn1:
     st.write('此过程需要等待一会，搜索中······')
     music_url_list = get_music(music_name)
     st.write(f'下列是搜索‘{music_name}’的结果')
