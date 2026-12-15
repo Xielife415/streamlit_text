@@ -64,7 +64,7 @@ if video_name and btn1:
         "cookie": st.secrets['DOUYIN_COOKIE']
     }
     response = requests.get(http, headers=headers,timeout=10)
-    r = r'video.*?play_addr.*?"url_list":\[.*?"(https://.*?-weba.*?)",.*?\]'
+    r = r'data.*?aweme_info.*?video.*?play_addr.*?"url_list":\[(.*?)\]'
     video_url_list = re.findall(r, response.text)
     st.write(f'下列是搜索‘{video_name}’的结果')
     count = 0
