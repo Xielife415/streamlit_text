@@ -1,3 +1,5 @@
+import streamlit
+st.code('''
 from DrissionPage import ChromiumPage
 import requests
 print('正在打开浏览器···')
@@ -62,3 +64,4 @@ while True:
     except Exception as e:
         print('已全部下载')
         break
+''')
