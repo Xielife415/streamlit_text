@@ -41,7 +41,7 @@ st.subheader('注:因平台限制，视频不能在此网页播放，请自行�
 st.caption('注:因平台限制，视频不能在此网页播放，请自行复制到浏览器打开播放并下载',text_alignment='center')
 col1,col2 = st.columns([0.9,0.1],vertical_alignment='bottom',width='stretch')
 with col1:
-    video_name = st.text_input('',placeholder='请输入你要搜索的视频类型',disabled=True)
+    video_name = st.text_input('搜索',placeholder='请输入你要搜索的视频类型',disabled=True)
 with col2:
     btn1 = st.button('搜索',width=70)
 url_name = quote(video_name)
