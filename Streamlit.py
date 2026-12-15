@@ -42,13 +42,13 @@ pg = st.navigation([
         title="大肥鱼音乐网",
         icon="🎵",
     ),
-    # st.Page(
-    #     'Streamlit视频.py',
-    #     title='大肥鱼爬虫工具(不可用,streamlit那边出了问题)',
-    #     icon='🐞'
-    # )
     st.Page(
-        "使用DrissionPage爬取主页内容",
+        'Streamlit视频.py',
+        title='大肥鱼爬虫工具(不可用,streamlit那边出了问题)',
+        icon='🐞'
+    ),
+    st.Page(
+        "Streamlit爬虫.py",
         title='使用DrissionPage爬取主页内容',
         icon='🐞'
     )
