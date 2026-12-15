@@ -55,14 +55,19 @@ if video_name:
         "cookie": st.secrets['DOUYIN_COOKIE'],
     }
     st.write('正在请求')
-    response = requests.get(http, headers=headers,timeout=10)
-    st.write(response.status_code)
-    r = r'data.*?aweme_info.*?video.*?play_addr.*?"url_list":\[.*?"(https://v11.*?)",.*?\].*?bit_rate'
-    video_url_list = re.findall(r, response.text)
-    st.write(f'下列是搜索‘{video_name}’的结果')
-    count = 0
-    for url in video_url_list:
-        count += 1
-        st.write(f'搜索结果{count}:')
-        st.write(url)
-        st.code(url,wrap_lines=True)
+    while True:
+        try:
+            response = requests.get(http, headers=headers,timeout=10)
+            st.write(response.status_code)
+            r = r'data.*?aweme_info.*?video.*?play_addr.*?"url_list":\[.*?"(https://v11.*?)",.*?\].*?bit_rate'
+            video_url_list = re.findall(r, response.text)
+            st.write(f'下列是搜索‘{video_name}’的结果')
+            count = 0
+            for url in video_url_list:
+                count += 1
+                st.write(f'搜索结果{count}:')
+                st.write(url)
+                st.code(url,wrap_lines=True)
+        except Exception as e:
+            print('已全部下载')
+            break
