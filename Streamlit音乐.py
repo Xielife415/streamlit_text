@@ -57,7 +57,7 @@ def get_music(music_name):
 # 搜索栏
 col1,col2 = st.columns([0.9,0.1],vertical_alignment='bottom',width='stretch')
 with col1:
-    music_name = st.text_input('',placeholder='请输入你要搜索的音乐')
+    music_name = st.text_input('搜索栏',placeholder='请输入你要搜索的音乐')
 with col2:
     btn1 = st.button('搜索',width=70)
 if music_name and btn1:
