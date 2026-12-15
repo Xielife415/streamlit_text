@@ -11,7 +11,8 @@ st.set_page_config(
     }
 )
 st.header('基于DrissionPage自动化爬取抖音主页内容')
-st.subheader('为了简便保存，视频和动图统一保存为MP4格式，图片保存为JPG格式，最终数据存储到‘用户名-data’文件夹')
+st.subheader('为了简便保存，视频和动图统一保存为MP4格式，图片保存为JPG格式')
+st.subheader('最终数据存储到‘用户名-data’文件夹')
 st.caption('仅供参考使用，无不良引导')
 st.write('用前必看：运行代码之前，需要在PyCharm安装DrissionPage库，同时要有Chrome浏览器')
 st.write('在终端输入：')
